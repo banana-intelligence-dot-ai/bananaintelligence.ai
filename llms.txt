@@ -5,7 +5,7 @@
 ## Products
 
 - [DayStart](https://daystartai.app): a personalized morning briefing podcast for iPhone. Your top story, calendar, and weather in about five minutes. Free to try.
-- [Plain Ballot](https://plainballot.com): a free, open source ballot guide. Every position is quoted exactly with its source; party labels stay hidden until asked; it never says how to vote. Agents can use its read-only MCP server at https://plainballot.com/mcp.
+- [Plain Ballot](https://plainballot.com): a free, nonpartisan voter guide that quotes each candidate in their own words, with a source for every quote. Compare candidates on your ballot; it never says how to vote. Agents can use its read-only MCP server at https://plainballot.com/mcp.
 - [Artifact News](https://artifactnews.ai): one interactive piece a day, made from the news. A new piece goes up every morning at 9 a.m. Eastern, made from that morning's news, and every number in it comes with its source. Free on the web.
 - [My Happenings](https://myhappenings.com) (beta): the news as a short show to hear or read, with new editions four times a day and every source listed.
 - [Louie](https://louietheemail.com): a free morning paper written for you, in your inbox at 7 a.m. Eastern on weekdays. You pick markets, sports and local news; it's made from the same checked newsroom.
