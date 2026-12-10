@@ -50,6 +50,8 @@ Follows the `taste` skill's house standard (Banana Intelligence row). Refreshed 
 
 ### Deployment
 
+**Claims gate (Banana CEO, 2026-12-09):** before every push to `main`, run `python3 -I scripts/claims_check.py`. It must print PASS. Every sentence in the hero, the meta/og/twitter descriptions and the llms.txt summary must be in `claims.txt`, mapped to a phrase the facts file (`~/.claude/skills/nate-speak/references/facts.md`) allows. A new claim needs Nate to add it to the facts file first. Work from a clean worktree off `main`; never touch uncommitted folders in the main checkout.
+
 Vercel serves `index.html` from the repo root — no build command. DNS: apex and `www.` point at Vercel via `cname.vercel-dns.com` / `76.76.21.21`. The canonical URL is the apex (`https://bananaintelligence.ai/`).
 
 ---

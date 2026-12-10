@@ -1,0 +1,16 @@
+# Every sentence in the hero (h1, lede), the meta/og/twitter descriptions and the llms.txt summary line
+# must appear here, mapped to the exact phrase in the facts file that allows it:
+#   ~/.claude/skills/nate-speak/references/facts.md
+# Format: sentence || facts phrase. Checked by scripts/claims_check.py before every push to main.
+Excellence. || "Excellence. For everyone."
+For everyone. || "Excellence. For everyone."
+An app studio. || the studio and LLC behind Nate's apps
+An app studio from Nate Peace. || the studio and LLC behind Nate's apps
+Banana Intelligence is Nate Peace’s app studio. || the studio and LLC behind Nate's apps
+Banana Intelligence is Nate Peace's app studio. || the studio and LLC behind Nate's apps
+Artifact News sources every number. || with every number sourced
+My Happenings lists every source. || every source listed
+Plain Ballot quotes every candidate exactly, with a link. || quoted exactly, with a link to the source
+Artifact News sources every number, My Happenings lists every source, and Plain Ballot quotes every candidate exactly, with a link. || with every number sourced
+Artifact News sources every number, My Happenings lists every source, and Plain Ballot quotes every candidate exactly, with a link to the source. || quoted exactly, with a link to the source
+7 apps live. || Banana Intelligence has seven apps live
