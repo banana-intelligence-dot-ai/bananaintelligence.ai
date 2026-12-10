@@ -1,6 +1,6 @@
 # Banana Intelligence
 
-> Banana Intelligence is Nate Peace's app studio. We build small apps that make your day easier. 7 apps live.
+> Banana Intelligence is Nate Peace's app studio. One newsroom reads the news once and checks every claim against its source; Artifact News, DayStart, My Happenings and Louie each make it for one person. 7 apps live.
 
 ## Products
 
