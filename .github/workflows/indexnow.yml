@@ -1,0 +1,49 @@
+name: IndexNow
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**/*.html'
+      - llms.txt
+      - sitemap.xml
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Wait for Vercel deployment
+        run: |
+          curl -fsS --retry 10 --retry-delay 15 --retry-all-errors https://bananaintelligence.ai/ >/dev/null
+          sleep 60
+
+      - name: Ping changed URLs
+        shell: sh
+        run: |
+          set -eu
+          sitemap_file=$(mktemp)
+          trap 'rm -f "$sitemap_file"' 0
+          curl -fsS https://bananaintelligence.ai/sitemap.xml >"$sitemap_file"
+
+          urls=$(git diff --name-only HEAD~1 HEAD | sh scripts/indexnow-changed-urls.sh "$sitemap_file")
+          if [ -z "$urls" ]; then
+            printf 'No changed URLs are present in the live sitemap; skipping IndexNow.\n'
+            exit 0
+          fi
+
+          set --
+          while IFS= read -r url; do
+            set -- "$@" "$url"
+          done <<EOF
+          $urls
+          EOF
+
+          sh scripts/indexnow-ping.sh "$@"
