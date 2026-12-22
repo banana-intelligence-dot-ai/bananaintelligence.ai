@@ -2,13 +2,7 @@
 
 ## Response style (user preference)
 
-Every response to Nate must:
-
-- **Be succinct.** No throat-clearing, no recap of the request, no "great question." Get to the point and stop.
-- **End with a TL;DR** — a short bulleted list of what just happened or what was decided.
-- **End with an Actions Needed** — a short bulleted list of what Nate needs to do next. If nothing is needed, say "None" — don't omit the section.
-
-These two lists go at the very end of the response, in that order. Skip them only for trivially short replies (a single sentence answer to a yes/no question).
+Follow the reply format in the global instructions. No TL;DR or Actions Needed sections.
 
 ## Skill usage
 
@@ -84,23 +78,14 @@ Before implementing:
 
 Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
 
-## 3. Own the Codebase
+## 3. Do What the Ticket Asks
 
-**This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.**
+- Do exactly what the ticket asks. A problem that blocks the ticket is part of the ticket.
+- List other problems you notice (file, issue, why it matters) at the end of your report instead of fixing them.
+- Remove only the imports, variables, and functions that your own change left unused.
+- Match the existing style.
 
-(Nate, 2026-11-10. This replaces the old "Surgical Changes" rule.)
-
-When a task takes you into an area:
-- Merge duplicate code you find there instead of bolting a new copy on.
-- Fix related bugs you find there instead of only mentioning them.
-- Remove dead code in that area: imports, variables and functions nothing uses.
-- Match the existing style, unless you are deliberately changing it across the whole area.
-
-Keep it easy to check:
-- Put each cleanup in its own commit, separate from the task's change, with tests passing before and after.
-- Stay in the area the task touches. A problem somewhere else gets a line in the roadmap, not a detour.
-
-The test: the area you worked in is simpler and more correct than you found it, and every commit says why.
+The test: every changed line traces back to the ticket.
 
 ## 4. Goal-Driven Execution
 
