@@ -29,11 +29,11 @@ Static single-page site for Banana Intelligence, Nate Peace's studio for persona
 
 Follows the `taste` skill's house standard (Banana Intelligence row). Refreshed 2026-10-26.
 
-- **Voice:** Nate's voice (`nate-speak`): calm, specific, no hype, no em dashes, no exclamation marks. The motto is "Excellence. For everyone." (Nate, 2026-11-02; replaces the Oct 26 "What was once exclusive to the elites" line)
+- **Voice:** Nate's voice (`nate-speak`): calm, specific, no hype, no em dashes, no exclamation marks. The motto is "Excellence. For everyone."
 - **Type:** Hanken Grotesk only, headings included (sans since 2026-11-11). No serif.
 - **Palette:** banana `#FFD23F` as the one accent (shared with DayStart). Warm off-white paper `#FBF8F0` and ink `#1A1407` in light; `#12100B` and `#F4EFE3` in dark.
-- **Signature:** the wall. Three rows of real product screens under the hero, drifting slowly in opposite directions (like Nate's X banner), pausing on hover and focus, a static grid under Reduce Motion. (Nate, 2026-11-11: "let's overwhelm them with what we're building." It replaced the DayStart ready-screen card and its pointer light.)
-- **Lineup (2026-11-11, app studio):** DayStart, Plain Ballot, Artifact News, Spooky Particles, Politicians by Jev, My Happenings (all Live; My Happenings is live and free, HQ Nov 26). Jev is live but not in active development (Nate, Nov 11); show it as Live. natepeace.com may appear on the wall as Nate's site. Each app's status (live, beta, paused), its one line and its delivery time live in `data/apps.json`. Change them there and run `node tools/status.mjs`; it writes the hero count, the wall's lines, the one-person-many-apps list, agents.md and llms.txt. The deploy runs `node tools/status.mjs --check` and fails if a page disagrees. Don't name unannounced or private projects anywhere (copy, metadata, alt text, comments, sitemap), and nothing about trading. SupportGrid is a separate company and stays off.
+- **Signature:** the wall. Three rows of real product screens under the hero, drifting slowly in opposite directions (like Nate's X banner), pausing on hover and focus, a static grid under Reduce Motion.
+- **Lineup (2026-11-11, app studio):** DayStart, Plain Ballot, Artifact News, Spooky Particles, Politicians by Jev, My Happenings (all Live; My Happenings is live and free, HQ Nov 26). Jev is live but not in active development; show it as Live. natepeace.com may appear on the wall as Nate's site. Each app's status (live, beta, paused), its one line and its delivery time live in `data/apps.json`. Change them there and run `node tools/status.mjs`; it writes the hero count, the wall's lines, the one-person-many-apps list, agents.md and llms.txt. The deploy runs `node tools/status.mjs --check` and fails if a page disagrees. Show only the apps listed there.
 
 ### Don't change without intent
 
