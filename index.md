@@ -27,7 +27,7 @@ An app studio. DayStart, Plain Ballot, Artifact News and more. **7 apps live.**
   ![Spooky Particles home page: the headline Fixed by the time you realize it’s broken, above a real alert card, Production deploy failed, then Fixed in d0c7f6c, live 9 min 48 s later](https://bananaintelligence.ai/media/wall/card-spooky.webp)
 
 - [**Plain Ballot**](https://plainballot.com/?ct=banana)
-  Every candidate quoted exactly, with a link to the source.
+  Every position quoted exactly, with a link to the source.
   ![where two candidates for Governor of California stand on two issues](https://bananaintelligence.ai/media/wall/card-plainballot.webp)
 
 - [**Politicians by Jev**](https://www.natepeace.com/games/politicians-by-jev?ct=banana)

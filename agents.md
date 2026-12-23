@@ -26,7 +26,7 @@ Same words as the home page, https://bananaintelligence.ai/index.md.
 - My Happenings: The news as a short show to hear or read. https://myhappenings.com/
 - Louie: A morning paper written for one reader, every weekday at 7am Eastern. https://louietheemail.com/
 - Spooky Particles: Tells your coding agent when an app you shipped breaks. https://spookyparticles.com/
-- Plain Ballot: Every candidate quoted exactly, with a link to the source. https://plainballot.com/
+- Plain Ballot: Every position quoted exactly, with a link to the source. https://plainballot.com/
 - Politicians by Jev: Ask about 100 famous politicians. https://www.natepeace.com/games/politicians-by-jev
 
 ## Do

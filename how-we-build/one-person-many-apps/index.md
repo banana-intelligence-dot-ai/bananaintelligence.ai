@@ -41,7 +41,7 @@ Seven apps, each with a page of its own.
 - **[Spooky Particles](https://bananaintelligence.ai/what-we-make/spooky-particles/)**
   Tells your coding agent when an app you shipped breaks.
 - **[Plain Ballot](https://bananaintelligence.ai/what-we-make/plain-ballot/)**
-  Every candidate quoted exactly, with a link to the source.
+  Every position quoted exactly, with a link to the source.
 - **[Politicians by Jev](https://bananaintelligence.ai/what-we-make/politicians-by-jev/)**
   Ask about 100 famous politicians.
 
